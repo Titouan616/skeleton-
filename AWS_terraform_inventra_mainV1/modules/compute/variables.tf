@@ -1,0 +1,12 @@
+variable "name_prefix" { type = string }
+variable "aws_region" { type = string }
+variable "ami_id" { type = string }
+variable "instance_type_frontend" { type = string }
+variable "instance_type_backend" { type = string }
+variable "key_pair_name" { type = string }
+variable "subnet_id_frontend" { type = string }
+variable "subnet_id_backend" { type = string }
+variable "sg_frontend_id" { type = string }
+variable "sg_backend_id" { type = string }
+variable "instance_profile_name" { type = string }
+variable "db_ssm_path" { type = string }

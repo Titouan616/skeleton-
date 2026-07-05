@@ -1,0 +1,12 @@
+# Copiez ce fichier sous le nom terraform.tfvars puis renseignez vos valeurs.
+# Ne committez jamais terraform.tfvars : il contient le mot de passe de la base.
+# Il est d'ailleurs déjà ignoré via .gitignore.
+
+aws_region   = "eu-west-1"
+project_name = "inventra"
+
+key_pair_name = "votre-keypair"     # à créer dans la console EC2 avant de lancer terraform apply
+allowed_ssh_cidr = "0.0.0.0/0"     # remplacez par votre IP publique (obtenue via : curl ifconfig.me)
+
+db_password = "ChangeMe123!"        # 8 caractères minimum, exigés par RDS
+alert_email = "titouan.faure49@icloud.com"
